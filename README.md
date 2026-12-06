@@ -5,3 +5,10 @@
 เว็บ: https://nissarameen.github.io/coco-office/
 
 ทุกครั้งที่ merge เข้า `main` ไฟล์ใน `dist/` จะถูก deploy ขึ้น GitHub Pages อัตโนมัติ (`.github/workflows/pages.yml`)
+
+## การแสดงผลวัสดุ (viewer-r9)
+
+- วัสดุแบบ PBR: กำหนดความเงา (roughness/metalness) ตามชนิดวัสดุ, bump จาก texture เดิมของแต่ละวัสดุ และผิวปูนฉาบแบบ procedural สำหรับผนังที่ไม่มี texture โดยไม่ต้องโหลดไฟล์เพิ่ม
+- แสง environment แบบ procedural + เงาแดดที่คำนวณครั้งเดียว (อัปเดตเมื่อเลื่อนแสงอาทิตย์) จึงเบาบนมือถือ
+- มุมภายนอกโหลดเฉพาะส่วนชั้น 3 ของโมเดลเดิม (`exterior-upper-v8`) และโมเดลชั้น 1–2 แบบรวม vertex ซ้ำ (`latest-floor*-v8`)
+- บังคับระดับคุณภาพได้ด้วย `?q=mobile` หรือ `?q=desktop`
