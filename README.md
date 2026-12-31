@@ -4,6 +4,8 @@
 
 เว็บ: https://nissarameen.github.io/coco-office/
 
+ภาพเรนเดอร์: https://nissarameen.github.io/coco-office/iso/ (ไฟล์อยู่ใน `dist/iso/`) มุมไอโซทั้งหลังและแยกชั้น กลางวันกับกลางคืน ภาพภายนอก 3 มุม และภาพในห้องห้องละ 2 ภาพ
+
 ทุกครั้งที่ merge เข้า `main` ไฟล์ใน `dist/` จะถูก deploy ขึ้น GitHub Pages อัตโนมัติ (`.github/workflows/pages.yml`)
 
 ## การแสดงผลวัสดุ (viewer-r9)
